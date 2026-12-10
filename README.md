@@ -1,1 +1,1 @@
-# kyrgyzstan-site
+# kyrgyzstan
